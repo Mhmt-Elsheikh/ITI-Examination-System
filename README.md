@@ -10,6 +10,8 @@
 ## 📖 Overview
 The **ITI Examination System** is a comprehensive digital solution designed to automate the academic lifecycle at the Information Technology Institute (ITI). The system ensures accuracy, efficiency, and scalability by covering the full data cycle—from Database Design and ETL processing to Interactive Dashboards.
 
+Automated auditing and report generation with SSRS reduced manual administrative processing by about 70% (author's estimate).
+
 **The solution serves four key pillars:**
 1.  **Academic Management:** Streamlining complex relationships between Students, Courses, and Instructors using a highly normalized Database Design.
 2.  **Assessment Automation:** Providing a secure environment for automated exam generation and result processing.
